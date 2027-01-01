@@ -1,6 +1,15 @@
-.Rproj.user
+# R files
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
-Python_Files_Folder/.ipynb_checkpoints/Project_2-checkpoint.ipynb
+
+# Jupyter checkpoints
 .ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Specific notebook checkpoint
+Python_Files_Folder/.ipynb_checkpoints/Project_2-checkpoint.ipynb
+
+# All MP4 videos
+*.mp4
