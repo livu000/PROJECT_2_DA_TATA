@@ -3,6 +3,7 @@
 .Rhistory
 .RData
 .Ruserdata
+R_Studio_Files_Folder.Rproj
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
